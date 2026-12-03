@@ -6,7 +6,7 @@ package javaappgui02;
 
 /**
  *
- * @author iektm1-11
+ * @author Administrator
  */
 public class JavaAppGUI02 {
 
@@ -15,8 +15,12 @@ public class JavaAppGUI02 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        MainFrame mf = new MainFrame();
-        mf.setVisible(true):
+        MainFrame mf = new MainFrame("Η Εφαρμογή μου");
+        mf.setVisible(true);
+        mf.setResizable(false);
+        
+        
+       
     }
     
 }
